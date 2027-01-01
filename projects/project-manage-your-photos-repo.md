@@ -3,6 +3,7 @@ layout: post
 title: ManageYourPhotosRepo
 order: 3
 description: Sync your photo selection across devices and backup storages with a foto file list baseline.
+tags: [.NET, Cross-Platform, Photography, Photo Management, Backup, Sync, Personal Tool]
 img: ManageYourPhotosRepo-title-picture.png
 tech: "C# · .NET 8 · Windows, macOS & Linux"
 links: '<a href="https://github.com/Kang-Jack/ManageYourPhotosRepo">GitHub</a>'

@@ -3,6 +3,7 @@ layout: post
 title: BME-Knowledge-WIKI
 order: 1
 description: A bilingual knowledge-base website for Frontiers of Biomedical Engineering.
+tags: [JavaScript, Python, React, FastAPI, Knowledge Graph, Biomedical Engineering, Knowledge Base, Bilingual, Study Notes]
 img: BME-title-picture.png
 tech: "JavaScript · Python · React · FastAPI"
 links: '<a href="https://bme-knowledge-wiki.pages.dev">🌐 Live site</a> · <a href="https://github.com/Kang-Jack/BME-Knowledge-WIKI">GitHub</a>'

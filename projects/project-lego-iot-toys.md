@@ -3,6 +3,7 @@ layout: post
 title: LEGO IoT Toys for Kids
 order: 7
 description: Two Arduino LEGO toys for kids — a crane that lifts, and a train crossing light that knows when the train is coming.
+tags: [C++, Arduino, LEGO, IoT, Kids, STEM Education, Toys]
 img: LEGO-IoT-Toys-title-picture.png
 tech: "C++ · Arduino · LEGO"
 links: '<a href="https://github.com/Kang-Jack/Crane-Lego">Crane-Lego</a> · <a href="https://github.com/Kang-Jack/TrainLight-Lego">TrainLight-Lego</a>'

@@ -3,6 +3,7 @@ layout: post
 title: AuditAgent
 order: 2
 description: A lightweight local code review and security audit agent with Web UI, Docker deployment, and MCP service.
+tags: [ASP.NET Core, Next.js, Docker, MCP, LLM Agent, Code Review, Security Audit, .NET, Personal Agent, Guardrail]
 img: AuditAgent-title-picture.png
 tech: "C# · ASP.NET Core · Next.js · Docker · MCP"
 links: '<a href="https://github.com/Kang-Jack/AuditAgent">GitHub</a>'

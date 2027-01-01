@@ -3,6 +3,7 @@ layout: post
 title: RaspberryPi-PMS5300
 order: 4
 description: An Air Quality Index monitor using a Raspberry Pi and Plantower PMS5300 sensor.
+tags: [Python, Raspberry Pi, IoT, Air Quality, PMS5300, Environmental Monitoring, Home Lab]
 img: RaspberryPi-PMS5300-title-picture.png
 tech: "Python · Raspberry Pi · IoT"
 links: '<a href="https://github.com/Kang-Jack/RaspberryPi-PMS5300">GitHub</a>'

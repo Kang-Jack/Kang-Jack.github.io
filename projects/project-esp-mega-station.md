@@ -3,6 +3,7 @@ layout: post
 title: ESP-Mega-Station
 order: 6
 description: An IoT platform combining an Arduino Mega's many pins with an ESP12's WiFi.
+tags: [Arduino Mega, ESP12, WiFi, IoT, MQTT, IoT Platform, Home Lab]
 img: ESP-Mega-Station-title-picture.png
 tech: "Arduino Mega · ESP12 · WiFi · IoT"
 links: '<a href="https://github.com/Kang-Jack/ESP-Mega-Station">GitHub</a>'

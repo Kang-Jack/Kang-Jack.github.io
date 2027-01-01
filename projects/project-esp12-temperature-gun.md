@@ -3,6 +3,7 @@ layout: post
 title: ESP12-TemperatureGun
 order: 5
 description: An ESP12 infrared temperature gun with MLX90614 and BMP280 sensors, OLED display, and low-power design.
+tags: [C++, ESP12, IoT, MLX90614, BMP280, OLED, Temperature Measurement, Low Power]
 img: ESP12-TemperatureGun-title-picture.png
 tech: "C++ · ESP12 · IoT"
 links: '<a href="https://github.com/Kang-Jack/ESP12-TemperatureGun">GitHub</a>'
