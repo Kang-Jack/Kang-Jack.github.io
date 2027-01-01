@@ -3,7 +3,7 @@ layout: post
 title: What about Me
 date: 2018-06-13 13:32:20 +0300
 description: Rest and live, beyond work.
-tags: [Me, Beijing]
+tags: [Me, Beijing, Photography, Software Architect]
 img: summer_beijing.jpg
 permalink: /what-about-the-blog/
 ---

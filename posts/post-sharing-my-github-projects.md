@@ -3,6 +3,7 @@ layout: post
 title: Sharing my GitHub projects
 date: 2027-01-01 10:56:00 +0800
 description: Why I publish my projects and interesting things on GitHub, and what you can find there.
+tags: [GitHub, Open Source, Sharing, IoT, Home Lab, Personal Tool, Knowledge Sharing]
 img: sharing-title-picture.png
 permalink: /sharing-my-github-projects/
 ---
