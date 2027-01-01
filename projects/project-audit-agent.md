@@ -3,11 +3,12 @@ layout: post
 title: AuditAgent
 order: 2
 description: A lightweight local code review and security audit agent with Web UI, Docker deployment, and MCP service.
-tags: [CSharp, ASP.NET Core, Microsoft.Extensions.AI, Next.js, React, TypeScript, Docker, MCP, SQLite, LLM Agent, Code Review, Security Audit, .NET, Personal Agent, Guardrail]
+tags: [CSharp, ASP.NET Core, Microsoft.Extensions.AI, Next.js, React, TypeScript, Docker, MCP, SQLite, LLM Agent, Code Review, Security Audit, .NET, Personal Agent, Guardrail, Daily Tool]
 img: AuditAgent-title-picture.png
 tech: "C# · ASP.NET Core · Next.js · Docker · MCP"
 links: '<a href="https://github.com/Kang-Jack/AuditAgent">GitHub</a>'
 permalink: /projects/audit-agent/
+repo: https://github.com/Kang-Jack/AuditAgent
 ---
 
 C# · ASP.NET Core · Next.js · Docker · MCP
@@ -35,6 +36,8 @@ Since then, several companies have open-sourced similar tools aimed at teams and
 
 ## What it audits
 
+<img src="{{ '/assets/img/AuditAgent-security-audit.png' | relative_url }}" alt="Code security audit" width="640">
+
 - **Code review** — correctness, maintainability, and consistency of local repositories, file by file or for a specific git commit snapshot, with per-file reports
 - **Code security review** — security-focused audit rules (injection, credential handling, unsafe APIs, data exposure, and your own checklist) applied the same way
 - **AI-generated code** — a lightweight maintenance pipeline for locally generated code: generate locally, audit locally, fix, repeat — before the code ever leaves your machine
@@ -54,6 +57,8 @@ Since then, several companies have open-sourced similar tools aimed at teams and
 ## How it works
 
 <img src="{{ '/assets/img/AuditAgent-architecture-diagram.png' | relative_url }}" alt="AuditAgent system architecture">
+
+<img src="{{ '/assets/img/AuditAgent-guardrail-pipeline.png' | relative_url }}" alt="Agent guardrail pipeline">
 
 - **CodeRepo workspace** — all audit operations run inside `CodeRepo/`: repositories in `CodeRepo/repos/`, commit snapshots in `CodeRepo/checkouts/{sha}/`, audit output (JSON per file + `status.json`) in `CodeRepo/review-report/`. The backend is constrained to this folder, and its file/git tools are read-only
 - **Web UI** — pick a folder from the file tree, choose or edit the audit prompt, run the review, read the results; a Git History tab audits a specific commit snapshot

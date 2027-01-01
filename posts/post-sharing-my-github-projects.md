@@ -18,10 +18,14 @@ After I cleaned up my past projects, I started to think about how I am going to 
 
 Some projects come from my daily work and daily study materials, notes and other stuff, from which I extract something that can be shared with the public. BME-Knowledge-WIKI is one of them: a bilingual knowledge base built from biomedical engineering lecture materials, with a knowledge graph, search and podcast, published as a website anyone can open. Sharing AI knowledge graphs, knowledge bases and AI projects is becoming a bigger part of what I publish.
 
+[AuditAgent]({{ site.baseurl }}/projects/audit-agent/) is another daily-work project: a lightweight local code review and security audit agent born from the idea that if an agent writes the code, an agent should audit every commit of it. It is a tool I use in daily work, reshaped so a personal agent — and its owner — can easily use it, with the review policy defined as a customizable agent prompt.
+
 ![Knowledge from daily work and study]({{ site.baseurl }}/assets/img/sharing-knowledge.png)
 
 <div style="background:#e8f4fd;border-radius:6px;padding:12px 16px;margin:12px 0">
 有些项目来自我的日常工作和日常学习资料、笔记和其他东西，我从中提取出可以与公众分享的部分。BME-Knowledge-WIKI 就是其中之一：一个基于生物医学工程讲座资料的中英双语知识库，带有知识图谱、搜索和播客，发布为任何人都可以打开的网站。分享 AI 知识图谱、知识库和 AI 项目，正在成为我发布内容中越来越重要的一部分。
+
+[AuditAgent]({{ site.baseurl }}/projects/audit-agent/) 是另一个来自日常工作的项目：一个轻量级本地代码审查与安全审查 Agent，源于「如果代码是 Agent 写的，就应该由 Agent 来审查每一次提交」的想法。它是我日常工作中使用的工具，并被重新塑造成个人 Agent 及其主人都能轻松使用的形态，审查策略由可自定义的 Agent 提示词定义。
 </div>
 
 ## Tools from my interests

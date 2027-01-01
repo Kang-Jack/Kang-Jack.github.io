@@ -8,6 +8,7 @@ img: ManageYourPhotosRepo-title-picture.png
 tech: "C# · .NET 8 · Windows, macOS & Linux"
 links: '<a href="https://github.com/Kang-Jack/ManageYourPhotosRepo">GitHub</a>'
 permalink: /projects/manage-your-photos-repo/
+repo: https://github.com/Kang-Jack/ManageYourPhotosRepo
 ---
 
 C# · .NET 8 · Windows, macOS & Linux

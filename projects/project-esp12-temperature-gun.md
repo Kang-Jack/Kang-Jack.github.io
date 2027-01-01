@@ -8,6 +8,7 @@ img: ESP12-TemperatureGun-title-picture.png
 tech: "C++ · ESP12 · IoT"
 links: '<a href="https://github.com/Kang-Jack/ESP12-TemperatureGun">GitHub</a>'
 permalink: /projects/esp12-temperature-gun/
+repo: https://github.com/Kang-Jack/ESP12-TemperatureGun
 ---
 
 C++ · ESP12 · IoT

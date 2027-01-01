@@ -8,6 +8,7 @@ img: LEGO-IoT-Toys-title-picture.png
 tech: "C++ · Arduino · LEGO"
 links: '<a href="https://github.com/Kang-Jack/Crane-Lego">Crane-Lego</a> · <a href="https://github.com/Kang-Jack/TrainLight-Lego">TrainLight-Lego</a>'
 permalink: /projects/lego-iot-toys/
+repo: https://github.com/Kang-Jack/Crane-Lego
 ---
 
 C++ · Arduino · LEGO

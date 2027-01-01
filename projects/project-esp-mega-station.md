@@ -8,6 +8,7 @@ img: ESP-Mega-Station-title-picture.png
 tech: "Arduino Mega · ESP12 · WiFi · IoT"
 links: '<a href="https://github.com/Kang-Jack/ESP-Mega-Station">GitHub</a>'
 permalink: /projects/esp-mega-station/
+repo: https://github.com/Kang-Jack/ESP-Mega-Station
 ---
 
 Arduino Mega · ESP12 · WiFi · IoT

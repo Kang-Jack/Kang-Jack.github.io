@@ -8,6 +8,7 @@ img: BME-title-picture.png
 tech: "JavaScript · Python · React · FastAPI"
 links: '<a href="https://bme-knowledge-wiki.pages.dev">🌐 Live site</a> · <a href="https://github.com/Kang-Jack/BME-Knowledge-WIKI">GitHub</a>'
 permalink: /projects/bme-knowledge-wiki/
+repo: https://github.com/Kang-Jack/BME-Knowledge-WIKI
 ---
 
 JavaScript · Python · React · FastAPI

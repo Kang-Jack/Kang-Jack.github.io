@@ -8,6 +8,7 @@ img: RaspberryPi-PMS5300-title-picture.png
 tech: "Python · Raspberry Pi · IoT"
 links: '<a href="https://github.com/Kang-Jack/RaspberryPi-PMS5300">GitHub</a>'
 permalink: /projects/raspberrypi-pms5300/
+repo: https://github.com/Kang-Jack/RaspberryPi-PMS5300
 ---
 
 Python · Raspberry Pi · IoT
