@@ -1,7 +1,7 @@
 ---
 layout: post
 title: ManageYourPhotosRepo
-order: 2
+order: 3
 description: Sync your photo selection across devices and backup storages with a foto file list baseline.
 img: ManageYourPhotosRepo-title-picture.png
 tech: "C# · .NET 8 · Windows, macOS & Linux"

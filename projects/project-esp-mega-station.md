@@ -1,7 +1,7 @@
 ---
 layout: post
 title: ESP-Mega-Station
-order: 5
+order: 6
 description: An IoT platform combining an Arduino Mega's many pins with an ESP12's WiFi.
 img: ESP-Mega-Station-title-picture.png
 tech: "Arduino Mega · ESP12 · WiFi · IoT"
