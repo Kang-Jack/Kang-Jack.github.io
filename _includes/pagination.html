@@ -1,0 +1,13 @@
+{% if paginator.total_pages > 1 %}
+<nav class="pagination" role="pagination">
+  <ul>
+    {% if paginator.previous_page %}
+      <li><a class="prev" href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}"><i class="fa fa-long-arrow-left" aria-hidden="true"></i> Prev</a></li>
+    {% endif %}
+    <li><span class="page-number">Page {{ paginator.page }} of {{ paginator.total_pages }}</span></li>
+    {% if paginator.next_page %}
+      <li><a class="next" href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}">Next <i class="fa fa-long-arrow-right" aria-hidden="true"></i></a></li>
+    {% endif %}
+  </ul>
+</nav>
+{% endif %}

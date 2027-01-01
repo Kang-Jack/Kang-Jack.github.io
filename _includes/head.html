@@ -1,0 +1,39 @@
+<head>
+  <meta charset="utf-8">
+  <title>{% if page.title %}{{page.title}} - {{site.title}}{% else %}{{site.title}}{% endif %}</title>
+  <meta content="{{ site.title }}" property="og:site_name">
+  {% if page.title %}<meta content="{{ page.title }}" property="og:title">{% else %}<meta content="{{ site.title }}" property="og:title">{% endif %}
+  {% if page.title %}<meta content="article" property="og:type">{% else %}<meta content="website" property="og:type">{% endif %}
+  {% if page.description %}<meta content="{{ page.description }}" property="og:description">{% else %}<meta content="{{ site.description }}" property="og:description">{% endif %}
+  {% if page.url %}<meta content="{{ site.url }}{{ page.url }}" property="og:url">{% endif %}
+  {% if page.date %}<meta content="{{ page.date | date_to_xmlschema }}" property="article:published_time">{% endif %}
+  {% if page.img %}<meta content="{{ site.url }}{{ site.baseurl }}/assets/img/{{ page.img }}" property="og:image">{% else %}<meta content="{{ site.url }}{{ site.baseurl }}/assets/img/{{ site.author-img }}" property="og:image">{% endif %}
+  {% if page.tags %}{% for tag in page.tags %}<meta content="{{ tag }}" property="article:tag">{% endfor %}{% endif %}
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" content="#263959">
+  <meta name="msapplication-navbutton-color" content="#263959">
+  <meta name="apple-mobile-web-app-status-bar-style" content="#263959">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=PT+Serif:400,700" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="{{ "/assets/fonts/font-awesome/css/font-awesome.min.css" | prepend: site.baseurl }}">
+  <!-- Styles -->
+  <link rel="stylesheet" href="{{ "/assets/css/main.css" | prepend: site.baseurl }}">
+  <style>
+    /* Wide title pictures (1280x640) must not be cropped in card thumbnails:
+       fit the whole image inside the thumbnail box instead of covering it. */
+    .post-thumbnail {
+      background-size: contain !important;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-color: #fff;
+    }
+    /* About Me card keeps the old theme style: photo fills the box (cover). */
+    #about .post-thumbnail {
+      background-size: cover !important;
+    }
+  </style>
+</head>

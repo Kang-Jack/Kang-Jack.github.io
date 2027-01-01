@@ -1,0 +1,26 @@
+title: Hello, world! I'm Jack Kang
+description: >-
+  Kang (Jack Kang): 10+ years building oilfield service software,
+  cloud SaaS on Azure & GCP, LLM agents and synthetic biology.
+permalink: ':title/'
+baseurl: ""
+url: "https://kang-jack.github.io"
+
+# Author Settings
+author: Jack Kang
+author-img: jack-kang.jpg
+about-author: I am a software architect and a father. Always hungry to keep learning, focus on interesting things.
+social-github: Kang-Jack
+social-email: laserk_klei@hotmail.com
+
+# Build Settings
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+  - jekyll-paginate
+  - jemoji
+
+paginate: 8
+paginate_path: "/page/:num"
+
+exclude: ["reference", "README.md", "Gemfile", "Gemfile.lock", "node_modules", "gulpfile.js", "package.json", "yarn.lock"]

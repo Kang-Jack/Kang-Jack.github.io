@@ -1,0 +1,67 @@
+---
+layout: main
+---
+
+<!-- About Me: always on top, links to the "What about Me" page -->
+<article class="post" id="about" style="cursor:pointer" onclick="if(!event.target.closest('a')) location.href='{{site.baseurl}}/what-about-the-blog/'">
+  <a class="post-thumbnail" style="background-image: url({{"/assets/img/summer_beijing.jpg" | prepend: site.baseurl}})" href="{{site.baseurl}}/what-about-the-blog/"></a>
+  <div class="post-content">
+    <h2 class="post-title"><a href="{{site.baseurl}}/what-about-the-blog/">About Me</a></h2>
+    <p>Hello, world! I'm <strong>Jack Kang</strong>, a software architect with <strong>10+ years of experience</strong> facilitating cutting-edge software solutions with a wide range of oilfield service applications and technology skills:</p>
+    <ul>
+      <li>5 years working on a cloud-based (Azure and GCP) new-generation oilfield service SaaS project</li>
+      <li>Over 5 years' expertise in large-system architecture development of an oilfield acquisition system framework platform</li>
+      <li>Microsoft Azure-certified Developer and DevOps Engineer</li>
+      <li>Focused on building agents based on large language models and synthetic biology</li>
+    </ul>
+    <span class="post-date"><a href="{{site.baseurl}}/what-about-the-blog/">What about Me →</a></span>
+  </div>
+</article>
+
+<!-- Posts: auto-grouped from files named post-*.md -->
+{% assign post_pages = site.pages | where_exp: "p", "p.name contains 'post-'" | where_exp: "p", "p.name != 'post-what-about-the-blog.md'" | sort: "date" | reverse %}
+{% if post_pages.size > 0 %}
+<h2 class="post-title" id="posts" style="margin:30px 0 20px">Posts</h2>
+{% for post in post_pages %}
+<article class="post">
+  {% if post.img %}
+    <a class="post-thumbnail" style="background-image: url({{"/assets/img/" | prepend: site.baseurl | append : post.img}})" href="{{post.url | prepend: site.baseurl}}"></a>
+  {% endif %}
+  <div class="post-content">
+    <h2 class="post-title"><a href="{{post.url | prepend: site.baseurl}}">{{post.title}}</a></h2>
+    <p>{{ post.content | strip_html | truncatewords: 15 }}</p>
+    <span class="post-date">{{post.date | date: '%Y, %b %d'}}&nbsp;&nbsp;&nbsp;—&nbsp;</span>
+    <span class="post-words">{% capture words %}{{ post.content | number_of_words }}{% endcapture %}{% unless words contains "-" %}{{ words | plus: 250 | divided_by: 250 | append: " minute read" }}{% endunless %}</span>
+  </div>
+</article>
+{% endfor %}
+{% endif %}
+
+<!-- Pinned Projects: auto-grouped from files named project-*.md, sorted by the order: field in each project's front matter -->
+<h2 class="post-title" id="projects" style="margin:30px 0 20px">Pinned Projects</h2>
+{% assign project_pages = site.pages | where_exp: "p", "p.name contains 'project-'" | sort: "order" %}
+{% for project in project_pages %}
+<article class="post">
+  {% if project.img %}
+    <a class="post-thumbnail" style="background-image: url({{"/assets/img/" | prepend: site.baseurl | append : project.img}})" href="{{project.url | prepend: site.baseurl}}"></a>
+  {% endif %}
+  <div class="post-content">
+    <h2 class="post-title"><a href="{{project.url | prepend: site.baseurl}}">{{project.title}}</a></h2>
+    <p>{{ project.description }} {{ project.links }}</p>
+    <span class="post-date">{{ project.tech }}</span>
+  </div>
+</article>
+{% endfor %}
+
+<script>
+// Whole-card click: clicking anywhere on a card (except a real link inside
+// it) goes to that card's page, same as clicking its thumbnail/title.
+document.querySelectorAll('article.post').forEach(function (card) {
+  var link = card.querySelector('.post-title a, a.post-thumbnail');
+  if (!link) return;
+  card.style.cursor = 'pointer';
+  card.addEventListener('click', function (event) {
+    if (!event.target.closest('a')) location.href = link.href;
+  });
+});
+</script>
